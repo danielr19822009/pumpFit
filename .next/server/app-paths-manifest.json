@@ -1,0 +1,9 @@
+{
+  "/not-found": "app/not-found.js",
+  "/renewals/page": "app/renewals/page.js",
+  "/register/page": "app/register/page.js",
+  "/attendance/page": "app/attendance/page.js",
+  "/page": "app/page.js",
+  "/clients/page": "app/clients/page.js",
+  "/mobile-checkin/page": "app/mobile-checkin/page.js"
+}
